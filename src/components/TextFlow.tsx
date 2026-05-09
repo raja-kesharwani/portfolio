@@ -16,7 +16,7 @@ type Column = {
 };
 
 const CHARS = ["G", "H", "B", "i", "j", "c", "n", "q", "r", "z", "o", "x", "a", ".", "'"];
-const ACCENT = "0, 0, 153";
+const ACCENT = "0, 89, 179";
 const BACKGROUND = "#000000";
 
 const CONFIG = {
